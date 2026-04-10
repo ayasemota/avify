@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #04001D;
+  --color-purple: #9E00FF;
+  --font-syne: var(--font-syne);
+}
+
+* {
+  transition: all .4s;
+}
+
+body {
+  font-family: var(--font-syne);
+}
